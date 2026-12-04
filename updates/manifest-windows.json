@@ -1,0 +1,14 @@
+{
+  "format": "sicherheitscheck-update/1",
+  "plattform": "windows",
+  "version": "2.1.0",
+  "datum": "2026-12-04",
+  "hinweise": [
+    "Neu: automatische, digital signierte Updates mit Rückfall auf die vorherige Version"
+  ],
+  "paket": {
+    "datei": "SicherheitsCheck-windows-update-2.1.0.zip",
+    "sha256": "16b30c8a2676523c206d039ea86a39a626b7d5841810dbec7827c065fa321cac",
+    "groesse": 105573
+  }
+}

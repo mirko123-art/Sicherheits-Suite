@@ -1,0 +1,14 @@
+{
+  "format": "sicherheitscheck-update/1",
+  "plattform": "linux",
+  "version": "1.1.0",
+  "datum": "2026-12-04",
+  "hinweise": [
+    "Neu: automatische, digital signierte Updates mit Rückfall auf die vorherige Version"
+  ],
+  "paket": {
+    "datei": "SicherheitsCheck-linux-update-1.1.0.zip",
+    "sha256": "885ac5f7f3773dc53d020a9f2f254f4f795c919321b1ea6a2f423c1ce4a42d43",
+    "groesse": 111429
+  }
+}

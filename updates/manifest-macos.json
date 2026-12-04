@@ -1,0 +1,14 @@
+{
+  "format": "sicherheitscheck-update/1",
+  "plattform": "macos",
+  "version": "1.1.0",
+  "datum": "2026-12-04",
+  "hinweise": [
+    "Neu: automatische, digital signierte Updates mit Rückfall auf die vorherige Version"
+  ],
+  "paket": {
+    "datei": "SicherheitsCheck-macos-update-1.1.0.zip",
+    "sha256": "87405e51a255c0956581a425fec8c15fcd2d2928fad95601a8d444aa6f2fc402",
+    "groesse": 62519
+  }
+}
